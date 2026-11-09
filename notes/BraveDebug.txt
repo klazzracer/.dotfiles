@@ -2,3 +2,7 @@ Brave (Wayland natif sous niri) : les popups (menus de favoris, popup Bitwarden,
 tout en repondant au clavier, parce que Chromium perd le menu de vue quand une "bulle" (sous-surface) se ferme
 pendant qu'il est ouvert ; corrige le 2026-11-04 avec ~/.config/brave-flags.conf contenant
 --disable-features=OzoneBubblesUsePlatformWidgets (XWayland contourne aussi, mais rend flou en echelle 1.25).
+
+2026-11-09 : avec Brave en mode "theme GTK", un aller-retour clair/sombre dans noctalia laisse les menus et popups
+de Brave en clair (couleur creme de la palette Gruvbox claire) meme apres redemarrage et meme avec --force-dark-mode ;
+regle en passant Brave sur "Classique" (brave://settings/appearance), Brave gere alors ses couleurs lui-meme.
