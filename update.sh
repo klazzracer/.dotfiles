@@ -53,7 +53,6 @@ ITEMS=(
     ".config/herdr-app/settings.json"
     ".config/herdr-app/themes/gruvbox-material.json"
     ".config/herdr-app/AGENTS.local.md"
-    ".config/herdr/config.toml"
 )
 
 # --- Elements propres a chaque machine : memes chemins relatifs a $HOME, mais
