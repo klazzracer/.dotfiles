@@ -17,3 +17,7 @@ ce fichier. Apres un changement : `update.sh --copy`, commit, push, puis
   - Tout le reste = defauts Herdr.
 - keys.json est edite : Herdr ne le met plus a jour, ajouter a la main les
   nouveaux raccourcis par defaut des futures versions.
+- Ligatures activees (font_ligatures: true, 2026-12-08). Connu et accepte :
+  sur la ligne de commande fish, `->` et `<=` ne se lient pas, car fish colore
+  `<`/`>` (redirections) autrement que les arguments et Herdr coupe les
+  ligatures aux changements de couleur (kitty non). Ne pas "corriger".
