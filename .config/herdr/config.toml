@@ -1,0 +1,52 @@
+# Herdr version terminal (TUI) — config de sdelage, 2026-12-08.
+# Assortie a l'appli (~/.config/herdr-app) : meme theme Gruvbox Material, memes
+# idees de raccourcis. Kitty capte la plupart des ctrl+shift+..., donc ce qui ne
+# passe pas a travers kitty est sur le prefixe ctrl+b + une touche simple.
+# Pas de hjkl (la personne n'aime pas). Valider : herdr config check
+# Appliquer a chaud : herdr server reload-config
+
+[theme]
+name = "gruvbox"
+
+[theme.custom]
+# Gruvbox Material Medium, comme kitty/noctalia/herdr-app.
+panel_bg = "reset"        # fond de kitty
+accent = "#a9b665"
+text = "#ddc7a1"
+active_row_bg = "#45403d"
+selection_bg = "#5a524c"
+
+[keys]
+prefix = "ctrl+b"
+
+# --- Touches directes (identiques a l'appli, passent a travers kitty)
+switch_workspace = "alt+1..9"
+switch_tab = "ctrl+1..9"
+next_tab = ["prefix+]", "alt+]"]           # ctrl+pagedown : touche non geree par herdr
+previous_tab = ["prefix+[", "alt+["]       # ctrl+pageup : idem
+next_agent = "alt+down"
+previous_agent = "alt+up"
+settings = ["prefix+s", "ctrl+comma"]
+rename_tab = ["prefix+shift+t", "f2"]
+rename_workspace = ["prefix+shift+w", "shift+f2"]
+
+# --- Panneaux : ctrl+b puis fleche
+focus_pane_left = "prefix+left"
+focus_pane_down = "prefix+down"
+focus_pane_up = "prefix+up"
+focus_pane_right = "prefix+right"
+cycle_pane_next = ""
+cycle_pane_previous = ""
+split_vertical = "prefix+\""      # nouveau panneau a droite
+split_horizontal = "prefix+%"     # nouveau panneau en bas
+close_pane = "prefix+x"
+zoom = "prefix+z"
+
+# --- Le reste au prefixe
+help = "prefix+?"
+toggle_sidebar = "prefix+b"
+new_workspace = "prefix+n"
+new_tab = "prefix+t"
+close_tab = "prefix+w"
+goto = "prefix+k"
+workspace_picker = "prefix+tab"
