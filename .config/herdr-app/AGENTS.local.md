@@ -21,3 +21,9 @@ ce fichier. Apres un changement : `update.sh --copy`, commit, push, puis
   sur la ligne de commande fish, `->` et `<=` ne se lient pas, car fish colore
   `<`/`>` (redirections) autrement que les arguments et Herdr coupe les
   ligatures aux changements de couleur (kitty non). Ne pas "corriger".
+- Version terminal (TUI, ~/.config/herdr/config.toml, suivie dans les dotfiles) :
+  theme gruvbox + couleurs Material, prefixe ctrl+b. Kitty capte la plupart des
+  ctrl+shift+..., donc : directs = alt+1..9, ctrl+1..9, alt+[ ], alt+haut/bas,
+  ctrl+comma, f2/shift+f2 ; prefixe = fleches (panneaux), " droite, % bas, x, z,
+  t onglet, w fermer onglet, n space, k goto, tab liste spaces, [ ] onglets, b, ?.
+  Herdr TUI 0.9.5 ne gere pas ctrl+pageup/pagedown.
