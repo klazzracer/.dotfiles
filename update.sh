@@ -49,6 +49,10 @@ ITEMS=(
     ".config/gtk-4.0"
     ".gtkrc-2.0"
     ".vim"
+    ".config/herdr-app/keys.json"
+    ".config/herdr-app/settings.json"
+    ".config/herdr-app/themes/gruvbox-material.json"
+    ".config/herdr-app/AGENTS.local.md"
 )
 
 # --- Elements propres a chaque machine : memes chemins relatifs a $HOME, mais
